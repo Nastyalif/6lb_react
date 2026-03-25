@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#93c5fd" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#glow)"/>
+
+  <!-- Neon streaks -->
+  <g opacity="0.85">
+    <path d="M-60 640 C 190 520, 320 520, 900 320" fill="none" stroke="#22c55e" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-40 560 C 210 440, 390 450, 920 240" fill="none" stroke="#60a5fa" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+    <path d="M-20 520 C 250 410, 430 420, 980 180" fill="none" stroke="#a78bfa" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+  </g>
+
+  <!-- Center badge -->
+  <g>
+    <rect x="190" y="310" width="420" height="180" rx="90" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)"/>
+    <text x="400" y="390" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial" font-size="54" font-weight="800" fill="#e0f2fe">NEON</text>
+    <text x="400" y="450" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial" font-size="44" font-weight="800" fill="#dbeafe">NIGHTS</text>
+  </g>
+</svg>
+

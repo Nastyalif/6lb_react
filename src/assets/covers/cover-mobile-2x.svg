@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070d1a"/>
+      <stop offset="0.5" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="25%" cy="20%" r="75%">
+      <stop offset="0" stop-color="#93c5fd" stop-opacity="0.95"/>
+      <stop offset="0.4" stop-color="#22c55e" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#glow)"/>
+
+  <!-- Neon streaks (denser) -->
+  <g opacity="0.92">
+    <path d="M-80 700 C 160 560, 320 580, 920 320" fill="none" stroke="#22c55e" stroke-width="20" stroke-linecap="round"/>
+    <path d="M-70 635 C 170 520, 360 540, 930 280" fill="none" stroke="#60a5fa" stroke-width="14" stroke-linecap="round" opacity="0.95"/>
+    <path d="M-55 590 C 200 470, 430 490, 1000 220" fill="none" stroke="#a78bfa" stroke-width="10" stroke-linecap="round" opacity="0.95"/>
+    <path d="M-40 520 C 235 405, 480 430, 1100 160" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  </g>
+
+  <g>
+    <rect x="160" y="300" width="480" height="200" rx="100" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.28)"/>
+    <text x="400" y="388" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial" font-size="58" font-weight="900" fill="#e0f2fe">NEON</text>
+    <text x="400" y="470" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial" font-size="48" font-weight="900" fill="#dbeafe">NIGHTS</text>
+    <text x="400" y="530" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial" font-size="22" font-weight="800" fill="rgba(255,255,255,0.75)">ALBUM</text>
+  </g>
+</svg>
+
