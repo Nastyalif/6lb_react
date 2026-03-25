@@ -17,6 +17,7 @@ export type AlbumAnnouncementProps = {
 };
 
 export default function AlbumAnnouncement(props: AlbumAnnouncementProps) {
+  // За умовою лабораторної показуємо лише перші 3 треки.
   const firstThree = props.tracks.slice(0, 3);
 
   return (
@@ -24,10 +25,12 @@ export default function AlbumAnnouncement(props: AlbumAnnouncementProps) {
       <div className={styles.layout}>
         <div className={styles.coverWrap}>
           <picture>
+            {/* На екранах від 768px підставляємо desktop-версію обкладинки. */}
             <source
               media="(min-width: 768px)"
               srcSet={`${coverDesktop1x} 1x, ${coverDesktop2x} 2x`}
             />
+            {/* На мобільних використовуємо окремо підготовлене кадрування. */}
             <source
               media="(max-width: 767px)"
               srcSet={`${coverMobile1x} 1x, ${coverMobile2x} 2x`}
@@ -35,6 +38,7 @@ export default function AlbumAnnouncement(props: AlbumAnnouncementProps) {
             <img
               className={styles.coverImg}
               src={coverMobile1x}
+              // 1x/2x дає чіткіше зображення на Retina/HiDPI екранах.
               srcSet={`${coverMobile1x} 1x, ${coverMobile2x} 2x`}
               alt={`Обкладинка альбому "${props.albumTitle}"`}
               width={800}
@@ -57,6 +61,7 @@ export default function AlbumAnnouncement(props: AlbumAnnouncementProps) {
             <h2 className={styles.tracksTitle}>Треки (1-3)</h2>
             <ol className={styles.tracksList}>
               {firstThree.map((track, idx) => (
+                // Key формується з назви + індексу в межах короткого списку.
                 <li className={styles.trackItem} key={`${track.title}-${idx}`}>
                   <span className={styles.trackIndex}>{idx + 1}.</span>
                   <span className={styles.trackMain}>{track.title}</span>
@@ -72,7 +77,7 @@ export default function AlbumAnnouncement(props: AlbumAnnouncementProps) {
             className={styles.listenButton}
             type="button"
             onClick={() => {
-              // Для лабораторної: демонструємо інтерактивність без зовнішніх API.
+              // Для лабораторної: показуємо реакцію UI без реального плеєра/API.
               window.alert("Плеєр буде додано пізніше. Натиснуто: Слухати.");
             }}
           >
